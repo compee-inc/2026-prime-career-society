@@ -137,6 +137,102 @@ const SESSION_DATA = [
 */
 const SESSION_DATA = [
   {
+    "id": "2026-12-03",
+    "date": "12.03",
+    "day": "THU",
+    "time": "19:00",
+    "location": "영등포구 양평동 인근 · 카페 전체 대관",
+    "status": "FULL",
+    "targetMen": 10,
+    "targetWomen": 10,
+    "note": "PRIME 2030 Edition · 10:10 모집 마감",
+    "badge": "PRIME 2030 Edition (2030 특집)<br>남녀 10:10 모집 마감",
+    "men": [
+      {
+        "occupation": "대기업",
+        "age": 93
+      },
+      {
+        "occupation": "중견기업",
+        "age": 93
+      },
+      {
+        "occupation": "대기업",
+        "age": 95
+      },
+      {
+        "occupation": "공무원",
+        "age": 96
+      },
+      {
+        "occupation": "경찰",
+        "age": 96
+      },
+      {
+        "occupation": "자영업",
+        "age": 94
+      },
+      {
+        "occupation": "개발자",
+        "age": 97
+      },
+      {
+        "occupation": "중견기업",
+        "age": 97
+      },
+      {
+        "occupation": "공공기관",
+        "age": 98
+      },
+      {
+        "occupation": "직장인",
+        "age": 99
+      }
+    ],
+    "women": [
+      {
+        "occupation": "대기업",
+        "age": 97
+      },
+      {
+        "occupation": "중견기업",
+        "age": 97
+      },
+      {
+        "occupation": "대학원생",
+        "age": "01"
+      },
+      {
+        "occupation": "공공기관",
+        "age": 97
+      },
+      {
+        "occupation": "공무원",
+        "age": 98
+      },
+      {
+        "occupation": "은행원",
+        "age": 97
+      },
+      {
+        "occupation": "영어강사",
+        "age": 98
+      },
+      {
+        "occupation": "간호사",
+        "age": 99
+      },
+      {
+        "occupation": "대기업",
+        "age": 95
+      },
+      {
+        "occupation": "금융유관기관",
+        "age": 99
+      }
+    ]
+  },
+  {
     "id": "2026-12-10",
     "date": "12.10",
     "day": "THU",
