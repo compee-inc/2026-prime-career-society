@@ -338,7 +338,7 @@ const SESSION_DATA = [
     "status": "CLOSED",
     "targetMen": 5,
     "targetWomen": 6,
-    "note": "Prime Marriage Edition · 모임 종료 · 매칭 결과 집계 중",
+    "note": "Prime Marriage Edition · 모임 종료 · 3쌍 매칭",
     "badge": "Prime Marriage Edition (5기 특집)<br>결혼을 진지하게 생각하는 분들만 · 미혼 증빙 필수<br>남 83~90년생 · 여 86~92년생 · 59,000원<br>11/23 개별 발표 후 승인된 분만 11/24(화)까지 입금",
     "men": [
       {
