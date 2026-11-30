@@ -257,7 +257,12 @@ const SESSION_DATA = [
     "targetWomen": 10,
     "note": "6:6 모이면 진행 · 최대 10:10 · 프로필 검토로 구성",
     "badge": "남 89년생 이하 · 여 92년생 이하<br>참가비 50,000원",
-    "men": [],
+    "men": [
+      {
+        "occupation": "중견기업",
+        "age": 90
+      }
+    ],
     "women": [
       {
         "occupation": "금융권",
@@ -266,6 +271,10 @@ const SESSION_DATA = [
       {
         "occupation": "공무원",
         "age": 96
+      },
+      {
+        "occupation": "공무원",
+        "age": 99
       }
     ]
   },
