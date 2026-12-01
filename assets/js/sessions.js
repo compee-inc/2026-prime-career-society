@@ -648,7 +648,7 @@ function _colHTML(label, participants, target, status) {
   const isEmpty   = count === 0;
 
   const rows = isEmpty
-    ? `<li class="sc-row sc-row--empty"><span class="sc-occ-empty">${status === 'RECRUITING' ? '신청 받는 중' : '모집 준비 중'}</span></li>`
+    ? `<li class="sc-row sc-row--empty"><span class="sc-occ-empty">${status === 'RECRUITING' ? '라인업 공개 준비 중' : '모집 준비 중'}</span></li>`
     : participants.map(_participantRow).join('');
 
   const seatLabel = isFull
@@ -733,10 +733,10 @@ function _renderTabs() {
 
   tabsEl.innerHTML = SESSION_DATA.map((s, i) => `
     <button
-      class="st-tab${i === 0 ? ' is-active' : ''}"
+      class="st-tab${i === _currentIndex ? ' is-active' : ''}"
       data-index="${i}"
       role="tab"
-      aria-selected="${i === 0}"
+      aria-selected="${i === _currentIndex}"
       aria-label="${s.date} ${s.day} 세션"
     >${s.date} <span class="st-tab-day">${s.day}</span></button>
   `).join('');
@@ -761,7 +761,11 @@ function _renderTabs() {
   if (!document.getElementById('session-tabs')) return;
   if (!SESSION_DATA || SESSION_DATA.length === 0) return;
 
-  _currentIndex = 0;
+  // 첫 화면: 라인업이 있는 모집 중 회차(가장 이른 날짜)를 먼저 보여줌
+  const firstLive = SESSION_DATA.findIndex(s =>
+    s.status !== 'FULL' && s.status !== 'CLOSED' && s.status !== 'SOON' &&
+    ((s.men || []).length + (s.women || []).length) > 0);
+  _currentIndex = firstLive >= 0 ? firstLive : 0;
   _renderTabs();
-  _renderCard(0, false);
+  _renderCard(_currentIndex, false);
 })();
