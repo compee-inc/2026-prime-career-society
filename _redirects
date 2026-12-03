@@ -7,3 +7,7 @@
 /insta     /   200
 /ad/       /ad         301
 /ad        /   200
+/ad-reels/ /ad-reels   301
+/ad-reels  /   200
+/ad-card/  /ad-card    301
+/ad-card   /   200
