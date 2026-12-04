@@ -35,6 +35,11 @@ const CONFIG = {
             "date": "11.27",
             "day": "FRI",
             "couples": 3
+        },
+        {
+            "date": "12.03",
+            "day": "THU",
+            "couples": 13
         }
     ],
     soonDates:    [],
