@@ -605,7 +605,7 @@ function appendPastRow(r) {
     <select class="pr-day">
       ${DAY_OPTIONS.map(d=>`<option${d===(r?.day||'SUN')?' selected':''}>${d}</option>`).join('')}
     </select>
-    <input type="number" class="pr-couples" placeholder="커플" value="${r?.couples??''}" min="0" max="8" />
+    <input type="number" class="pr-couples" placeholder="커플" value="${r?.couples??''}" min="0" max="20" />
     <button class="btn btn--icon" onclick="this.closest('.participant-row').remove()">×</button>
   `;
   editor.appendChild(row);
