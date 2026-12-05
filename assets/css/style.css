@@ -1101,3 +1101,7 @@ ul, ol { list-style: none; }
 
 /* Marriage edition apply button hover */
 .marriage-apply .btn:hover { background: #d4b896 !important; color: #111 !important; border-color: #d4b896 !important; }
+
+/* 신청 부담 안내 (12/5) */
+.apply-note{margin-top:14px;font-size:13px;line-height:1.6;letter-spacing:.02em;color:rgba(255,255,255,.72)}
+.apply .apply-note{color:inherit;opacity:.75}
