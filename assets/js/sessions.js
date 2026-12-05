@@ -143,12 +143,50 @@ const SESSION_DATA = [
     "time": "19:30",
     "location": "영등포구 양평동 인근 · 카페 전체 대관",
     "status": "RECRUITING",
-    "targetMen": 10,
-    "targetWomen": 10,
-    "note": "6:6 모이면 진행 · 최대 10:10 · 프로필 검토로 구성",
+    "targetMen": 6,
+    "targetWomen": 6,
+    "note": "6:6 진행 · 현재 신청자 기준, 라인업은 변동될 수 있어요",
     "badge": "남 89년생 이하 · 여 92년생 이하<br>참가비 50,000원",
-    "men": [],
-    "women": []
+    "men": [
+      {
+        "occupation": "중견기업 ★자산 인증",
+        "age": 90
+      },
+      {
+        "occupation": "핀테크",
+        "age": 92
+      },
+      {
+        "occupation": "공무원 ★자산 인증",
+        "age": 93
+      },
+      {
+        "occupation": "공기업",
+        "age": 94
+      }
+    ],
+    "women": [
+      {
+        "occupation": "승무원 (확인 중)",
+        "age": 93
+      },
+      {
+        "occupation": "교사 (확인 중)",
+        "age": 95
+      },
+      {
+        "occupation": "공무원",
+        "age": 96
+      },
+      {
+        "occupation": "확인 중",
+        "age": 98
+      },
+      {
+        "occupation": "공무원",
+        "age": 99
+      }
+    ]
   },
   {
     "id": "2026-12-17",
