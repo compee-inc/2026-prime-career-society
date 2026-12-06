@@ -179,12 +179,12 @@ const SESSION_DATA = [
         "age": 96
       },
       {
-        "occupation": "확인 중",
-        "age": 98
-      },
-      {
         "occupation": "공무원",
         "age": 99
+      },
+      {
+        "occupation": "금융권",
+        "age": "00"
       }
     ]
   },
