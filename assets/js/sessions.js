@@ -146,10 +146,10 @@ const SESSION_DATA = [
     "targetMen": 6,
     "targetWomen": 6,
     "note": "6:6 진행 · 현재 신청자 기준, 라인업은 변동될 수 있어요",
-    "badge": "남 89년생 이하 · 여 92년생 이하<br>참가비 50,000원",
+    "badge": "남 89년생 이하 · 여 92년생 이하<br>참가비 50,000원<br><span style=\"color:#B08A3E\">★ 자산 3억 이상 인증 완료 회원</span>",
     "men": [
       {
-        "occupation": "중견기업 ★자산 인증",
+        "occupation": "★ 중견기업",
         "age": 90
       },
       {
@@ -157,7 +157,7 @@ const SESSION_DATA = [
         "age": 92
       },
       {
-        "occupation": "공무원 ★자산 인증",
+        "occupation": "★ 공무원",
         "age": 93
       },
       {
