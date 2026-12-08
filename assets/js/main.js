@@ -99,8 +99,11 @@ const $$ = (sel, ctx = document) => [...ctx.querySelectorAll(sel)];
 
   const sessions = (CONFIG.stats?.pastSessions || []);
   const total    = sessions.reduce((sum, r) => sum + (r.couples || 0), 0);
+  const people   = sessions.reduce((sum, r) => sum + (r.participants || 0), 0);
 
-  totalEl.innerHTML = `<span class="past__total-num">${total}</span><span class="past__total-label">TOTAL MATCHES</span>`;
+  totalEl.innerHTML =
+    `<div class="past__total-item"><span class="past__total-num">${people}</span><span class="past__total-label">누적 참여 (명)</span></div>` +
+    `<div class="past__total-item"><span class="past__total-num">${total}</span><span class="past__total-label">누적 매칭 (쌍)</span></div>`;
 
   if (sessions.length === 0) {
     listEl.innerHTML = '<p class="past__empty">아직 진행된 세션이 없습니다.</p>';
@@ -112,7 +115,8 @@ const $$ = (sel, ctx = document) => [...ctx.querySelectorAll(sel)];
       <span class="past__row-no">${String(i + 1).padStart(2, '0')}</span>
       <span class="past__row-date">${r.date}</span>
       <span class="past__row-day">${r.day}</span>
-      <span class="past__row-couples">${r.couples == null ? '매칭 집계 대기 중' : `&#9829; ${r.couples} MATCH${r.couples !== 1 ? 'ES' : ''}`}</span>
+      ${r.participants ? `<span class="past__row-people">${r.participants}명 참여</span>` : ''}
+      <span class="past__row-couples">${r.couples == null ? '매칭 집계 대기 중' : `&#9829; ${r.couples}쌍 매칭`}</span>
     </div>`
   ).join('');
 })();

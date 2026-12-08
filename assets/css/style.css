@@ -934,9 +934,11 @@ ul, ol { list-style: none; }
 .past__total {
   display: flex;
   align-items: baseline;
-  gap: 0.75rem;
+  gap: 2.5rem;
+  flex-wrap: wrap;
   margin-bottom: 2.5rem;
 }
+.past__total-item { display: flex; align-items: baseline; gap: 0.6rem; }
 
 .past__total-num {
   font-size: clamp(2.8rem, 6vw, 4rem);
@@ -987,6 +989,13 @@ ul, ol { list-style: none; }
   color: rgba(17,17,17,0.38);
 }
 
+.past__row-people {
+  margin-left: auto;
+  font-size: 0.75rem;
+  font-weight: 500;
+  color: rgba(17,17,17,0.5);
+}
+.past__row-people + .past__row-couples { margin-left: 0; }
 .past__row-couples {
   margin-left: auto;
   font-size: 0.78rem;

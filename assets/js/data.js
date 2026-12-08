@@ -14,31 +14,37 @@ const CONFIG = {
         {
             "date": "10.16",
             "day": "FRI",
+            "participants": 12,
             "couples": 8
         },
         {
             "date": "11.12",
             "day": "THU",
+            "participants": 16,
             "couples": 12
         },
         {
             "date": "11.19",
             "day": "THU",
-            "couples": 12
+            "participants": 16,
+            "couples": 10
         },
         {
             "date": "11.20",
             "day": "FRI",
+            "participants": 16,
             "couples": 5
         },
         {
             "date": "11.27",
             "day": "FRI",
+            "participants": 10,
             "couples": 3
         },
         {
             "date": "12.03",
             "day": "THU",
+            "participants": 20,
             "couples": 13
         }
     ],
