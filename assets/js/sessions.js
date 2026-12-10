@@ -153,10 +153,6 @@ const SESSION_DATA = [
         "age": 89
       },
       {
-        "occupation": "확인 중",
-        "age": 89
-      },
-      {
         "occupation": "★ 중견기업",
         "age": 90
       },
@@ -173,31 +169,19 @@ const SESSION_DATA = [
         "age": 94
       },
       {
-        "occupation": "확인 중",
-        "age": 94
-      },
-      {
         "occupation": "노무사",
         "age": 96
+      },
+      {
+        "occupation": "확인 중",
+        "age": 89
+      },
+      {
+        "occupation": "확인 중",
+        "age": 94
       }
     ],
     "women": [
-      {
-        "occupation": "확인 중",
-        "age": 92
-      },
-      {
-        "occupation": "승무원 (확인 중)",
-        "age": 93
-      },
-      {
-        "occupation": "중견기업",
-        "age": 94
-      },
-      {
-        "occupation": "글로벌 브랜드",
-        "age": 96
-      },
       {
         "occupation": "공무원",
         "age": 96
@@ -209,6 +193,22 @@ const SESSION_DATA = [
       {
         "occupation": "금융권",
         "age": "00"
+      },
+      {
+        "occupation": "글로벌 브랜드",
+        "age": 96
+      },
+      {
+        "occupation": "중견기업",
+        "age": 94
+      },
+      {
+        "occupation": "승무원 (확인 중)",
+        "age": 93
+      },
+      {
+        "occupation": "확인 중",
+        "age": 92
       }
     ]
   },
