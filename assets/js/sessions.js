@@ -200,6 +200,10 @@ const SESSION_DATA = [
       },
       {
         "occupation": "중견기업",
+        "age": 97
+      },
+      {
+        "occupation": "중견기업",
         "age": 94
       },
       {
