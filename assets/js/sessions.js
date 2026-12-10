@@ -11,7 +11,7 @@ const SESSION_DATA = [
     "day": "THU",
     "time": "19:00",
     "location": "영등포구 양평동 인근 · 카페 전체 대관",
-    "status": "RECRUITING",
+    "status": "CLOSED",
     "targetMen": 8,
     "targetWomen": 8,
     "men": [
@@ -145,7 +145,7 @@ const SESSION_DATA = [
     "status": "RECRUITING",
     "targetMen": 8,
     "targetWomen": 8,
-    "note": "최소 6:6 · 최대 8:8 · 현재 신청자 기준, 라인업은 변동될 수 있어요",
+    "note": "남녀 8:8 모집 마감",
     "badge": "남 89년생 이하 · 여 92년생 이하<br>참가비 50,000원<br><span style=\"color:#B08A3E\">★ 자산 2억 이상 인증 완료 회원</span>",
     "men": [
       {
@@ -200,6 +200,10 @@ const SESSION_DATA = [
       },
       {
         "occupation": "건축사",
+        "age": 97
+      },
+      {
+        "occupation": "간호사",
         "age": 97
       },
       {
