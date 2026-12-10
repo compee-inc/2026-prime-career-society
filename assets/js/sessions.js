@@ -11,7 +11,7 @@ const SESSION_DATA = [
     "day": "THU",
     "time": "19:00",
     "location": "영등포구 양평동 인근 · 카페 전체 대관",
-    "status": "CLOSED",
+    "status": "RECRUITING",
     "targetMen": 8,
     "targetWomen": 8,
     "men": [
@@ -142,7 +142,7 @@ const SESSION_DATA = [
     "day": "FRI",
     "time": "19:30",
     "location": "영등포구 양평동 인근 · 카페 전체 대관",
-    "status": "RECRUITING",
+    "status": "CLOSED",
     "targetMen": 8,
     "targetWomen": 8,
     "note": "남녀 8:8 모집 마감",
