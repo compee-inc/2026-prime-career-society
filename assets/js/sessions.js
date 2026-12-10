@@ -175,8 +175,20 @@ const SESSION_DATA = [
     ],
     "women": [
       {
+        "occupation": "확인 중",
+        "age": 92
+      },
+      {
         "occupation": "승무원 (확인 중)",
         "age": 93
+      },
+      {
+        "occupation": "중견기업",
+        "age": 94
+      },
+      {
+        "occupation": "확인 중",
+        "age": 96
       },
       {
         "occupation": "공무원",
