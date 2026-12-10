@@ -199,16 +199,12 @@ const SESSION_DATA = [
         "age": 96
       },
       {
-        "occupation": "중견기업",
+        "occupation": "건축사",
         "age": 97
       },
       {
         "occupation": "중견기업",
         "age": 94
-      },
-      {
-        "occupation": "승무원 (확인 중)",
-        "age": 93
       },
       {
         "occupation": "확인 중",
