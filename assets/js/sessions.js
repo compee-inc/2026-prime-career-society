@@ -195,7 +195,7 @@ const SESSION_DATA = [
         "age": 94
       },
       {
-        "occupation": "확인 중",
+        "occupation": "글로벌 브랜드",
         "age": 96
       },
       {
