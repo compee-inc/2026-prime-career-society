@@ -137,6 +137,66 @@ const SESSION_DATA = [
 */
 const SESSION_DATA = [
   {
+    "id": "2026-12-17",
+    "date": "12.17",
+    "day": "THU",
+    "time": "19:30",
+    "location": "영등포구 양평동 인근 · 카페 전체 대관",
+    "status": "RECRUITING",
+    "targetMen": 10,
+    "targetWomen": 10,
+    "note": "6:6 모이면 진행 · 최대 10:10 · 프로필 검토로 구성",
+    "badge": "남 89년생 이하 · 여 92년생 이하<br>참가비 50,000원",
+    "men": [],
+    "women": []
+  },
+  {
+    "id": "2026-12-18",
+    "date": "12.18",
+    "day": "FRI",
+    "time": "19:30",
+    "location": "영등포구 양평동 인근 · 카페 전체 대관",
+    "status": "RECRUITING",
+    "targetMen": 10,
+    "targetWomen": 10,
+    "note": "6:6 모이면 진행 · 최대 10:10 · 프로필 검토로 구성",
+    "badge": "남 89년생 이하 · 여 92년생 이하<br>참가비 50,000원",
+    "men": [],
+    "women": []
+  },
+  {
+    "id": "2026-12-23",
+    "date": "12.23",
+    "day": "WED",
+    "time": "19:30",
+    "location": "영등포구 양평동 인근 · 카페 전체 대관",
+    "status": "RECRUITING",
+    "targetMen": 10,
+    "targetWomen": 10,
+    "note": "6:6 모이면 진행 · 최대 10:10 · 프로필 검토로 구성",
+    "badge": "남 89년생 이하 · 여 92년생 이하<br>참가비 50,000원",
+    "men": [],
+    "women": []
+  },
+  {
+    "id": "2026-12-24",
+    "date": "12.24",
+    "day": "THU",
+    "time": "19:30",
+    "location": "영등포구 양평동 인근 · 카페 전체 대관",
+    "status": "RECRUITING",
+    "targetMen": 10,
+    "targetWomen": 10,
+    "note": "6:6 모이면 진행 · 최대 10:10 · 프로필 검토로 구성",
+    "badge": "남 89년생 이하 · 여 92년생 이하<br>참가비 50,000원 · 크리스마스 이브 특집",
+    "men": [],
+    "women": []
+  }
+];
+
+/* 지난 회차 기록 (화면에는 표시하지 않음)
+[
+  {
     "id": "2026-12-11",
     "date": "12.11",
     "day": "FRI",
@@ -216,67 +276,7 @@ const SESSION_DATA = [
       }
     ]
   },
-  {
-    "id": "2026-12-17",
-    "date": "12.17",
-    "day": "THU",
-    "time": "19:30",
-    "location": "영등포구 양평동 인근 · 카페 전체 대관",
-    "status": "RECRUITING",
-    "targetMen": 10,
-    "targetWomen": 10,
-    "note": "6:6 모이면 진행 · 최대 10:10 · 프로필 검토로 구성",
-    "badge": "남 89년생 이하 · 여 92년생 이하<br>참가비 50,000원",
-    "men": [],
-    "women": []
-  },
-  {
-    "id": "2026-12-18",
-    "date": "12.18",
-    "day": "FRI",
-    "time": "19:30",
-    "location": "영등포구 양평동 인근 · 카페 전체 대관",
-    "status": "RECRUITING",
-    "targetMen": 10,
-    "targetWomen": 10,
-    "note": "6:6 모이면 진행 · 최대 10:10 · 프로필 검토로 구성",
-    "badge": "남 89년생 이하 · 여 92년생 이하<br>참가비 50,000원",
-    "men": [],
-    "women": []
-  },
-  {
-    "id": "2026-12-23",
-    "date": "12.23",
-    "day": "WED",
-    "time": "19:30",
-    "location": "영등포구 양평동 인근 · 카페 전체 대관",
-    "status": "RECRUITING",
-    "targetMen": 10,
-    "targetWomen": 10,
-    "note": "6:6 모이면 진행 · 최대 10:10 · 프로필 검토로 구성",
-    "badge": "남 89년생 이하 · 여 92년생 이하<br>참가비 50,000원",
-    "men": [],
-    "women": []
-  },
-  {
-    "id": "2026-12-24",
-    "date": "12.24",
-    "day": "THU",
-    "time": "19:30",
-    "location": "영등포구 양평동 인근 · 카페 전체 대관",
-    "status": "RECRUITING",
-    "targetMen": 10,
-    "targetWomen": 10,
-    "note": "6:6 모이면 진행 · 최대 10:10 · 프로필 검토로 구성",
-    "badge": "남 89년생 이하 · 여 92년생 이하<br>참가비 50,000원 · 크리스마스 이브 특집",
-    "men": [],
-    "women": []
-  }
-];
-
-/* 지난 회차 기록 (화면에는 표시하지 않음)
-[
-  {
+    {
     "id": "2026-12-03",
     "date": "12.03",
     "day": "THU",
