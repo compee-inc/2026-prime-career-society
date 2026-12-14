@@ -151,20 +151,6 @@ const SESSION_DATA = [
     "women": []
   },
   {
-    "id": "2026-12-18",
-    "date": "12.18",
-    "day": "FRI",
-    "time": "19:30",
-    "location": "영등포구 양평동 인근 · 카페 전체 대관",
-    "status": "RECRUITING",
-    "targetMen": 10,
-    "targetWomen": 10,
-    "note": "6:6 모이면 진행 · 최대 10:10 · 프로필 검토로 구성",
-    "badge": "남 89년생 이하 · 여 92년생 이하<br>참가비 50,000원",
-    "men": [],
-    "women": []
-  },
-  {
     "id": "2026-12-23",
     "date": "12.23",
     "day": "WED",
