@@ -145,6 +145,8 @@ const SESSION_DATA = [
     "status": "RECRUITING",
     "targetMen": 6,
     "targetWomen": 6,
+    "seatMen": "잔여 1석",
+    "seatWomen": "잔여 2~3석",
     "note": "6:6 모이면 진행 · 최대 10:10 · 프로필 검토로 구성",
     "badge": "남 89년생 이하 · 여 92년생 이하<br>참가비 50,000원<br><span style=\"color:#B08A3E\">★ 자산 2억 이상 인증 완료 회원</span>",
     "men": [
@@ -697,7 +699,7 @@ function _participantRow(p) {
 }
 
 /* ── 남/여 컬럼 생성 ─────────────────────────────────────── */
-function _colHTML(label, participants, target, status) {
+function _colHTML(label, participants, target, status, seatText) {
   const count     = participants.length;
   const remaining = target - count;
   const isFull    = remaining <= 0 || status === 'FULL' || status === 'CLOSED';
@@ -707,7 +709,9 @@ function _colHTML(label, participants, target, status) {
     ? `<li class="sc-row sc-row--empty"><span class="sc-occ-empty">${status === 'RECRUITING' ? '라인업 공개 준비 중' : '모집 준비 중'}</span></li>`
     : participants.map(_participantRow).join('');
 
-  const seatLabel = isFull
+  const seatLabel = seatText
+    ? `<span class="sc-seat-remain">${seatText}</span>`
+    : isFull
     ? `<span class="sc-seat-closed">마감</span>`
     : isEmpty
       ? `<span class="sc-seat-remain">모집 중</span>`
@@ -731,9 +735,9 @@ function _buildCard(s) {
   const columnsHTML = isSoon
     ? `<div class="sc-empty-state"><p>다음 회차는 11월 중 운영 예정이에요.</p><p>대기 신청을 해두시면 회차 오픈 즉시 문자로 가장 먼저 안내드려요.</p></div>`
     : `<div class="sc-columns">
-        ${_colHTML('MEN',   s.men,   s.targetMen,   s.status)}
+        ${_colHTML('MEN',   s.men,   s.targetMen,   s.status, s.seatMen)}
         <div class="sc-col-sep" aria-hidden="true"></div>
-        ${_colHTML('WOMEN', s.women, s.targetWomen, s.status)}
+        ${_colHTML('WOMEN', s.women, s.targetWomen, s.status, s.seatWomen)}
        </div>`;
 
   return `
