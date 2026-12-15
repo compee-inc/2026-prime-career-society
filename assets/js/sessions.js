@@ -751,6 +751,12 @@ function _buildCard(s) {
     <footer class="sc-footer">
       <div class="sc-gold-line" aria-hidden="true"></div>
       <p class="sc-footer-text">${s.note || 'SELECTED MEMBERS'}</p>
+      ${s.status === 'RECRUITING' ? `
+      <p style="margin:16px 0 8px;text-align:center;font-size:13px;color:#555;">신청서 쓰기 전에 자리부터 물어보세요</p>
+      <div style="display:flex;gap:8px;justify-content:center;flex-wrap:wrap;">
+        <a href="https://open.kakao.com/o/s0hsSXRi" target="_blank" rel="noopener" style="flex:1;min-width:140px;max-width:200px;padding:12px 10px;background:#FEE500;color:#191919;font-size:14px;font-weight:700;text-align:center;text-decoration:none;border-radius:6px;">카톡 빠른 문의</a>
+        <a href="https://ig.me/m/prime.society.seoul" target="_blank" rel="noopener" style="flex:1;min-width:140px;max-width:200px;padding:12px 10px;background:#111;color:#fff;font-size:14px;font-weight:700;text-align:center;text-decoration:none;border-radius:6px;">인스타 DM 문의</a>
+      </div>` : ''}
     </footer>
   </div>
 </div>`;
