@@ -161,10 +161,6 @@ const SESSION_DATA = [
         "age": 94
       },
       {
-        "occupation": "금융투자 (확인 중)",
-        "age": 93
-      },
-      {
         "occupation": "대기업",
         "age": 96
       },
