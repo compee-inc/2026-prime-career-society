@@ -169,7 +169,7 @@ const SESSION_DATA = [
         "age": 92
       },
       {
-        "occupation": "기자",
+        "occupation": "★ 기자",
         "age": 89
       }
     ],
