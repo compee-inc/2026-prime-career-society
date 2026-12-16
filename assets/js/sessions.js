@@ -189,10 +189,6 @@ const SESSION_DATA = [
         "age": 96
       },
       {
-        "occupation": "승무원 (확인 중)",
-        "age": 96
-      },
-      {
         "occupation": "간호사",
         "age": 95
       },
@@ -207,6 +203,10 @@ const SESSION_DATA = [
       {
         "occupation": "글로벌 브랜드",
         "age": 94
+      },
+      {
+        "occupation": "교사",
+        "age": 95
       }
     ]
   },
