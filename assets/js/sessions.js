@@ -145,8 +145,8 @@ const SESSION_DATA = [
     "status": "RECRUITING",
     "targetMen": 6,
     "targetWomen": 6,
-    "seatMen": "마감",
-    "seatWomen": "마감",
+    "seatMen": "잔여 1석",
+    "seatWomen": "잔여 1석",
     "note": "6:6 모이면 진행 · 최대 10:10 · 프로필 검토로 구성",
     "badge": "남 89년생 이하 · 여 92년생 이하<br>참가비 50,000원<br><span style=\"color:#B08A3E\">★ 자산 2억 이상 인증 완료 회원</span>",
     "men": [
