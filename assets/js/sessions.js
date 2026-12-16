@@ -179,7 +179,7 @@ const SESSION_DATA = [
         "age": 90
       },
       {
-        "occupation": "공공기관 (확인 중)",
+        "occupation": "공공기관",
         "age": 89
       }
     ],
