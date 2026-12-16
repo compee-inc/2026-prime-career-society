@@ -211,6 +211,10 @@ const SESSION_DATA = [
       {
         "occupation": "교사",
         "age": 95
+      },
+      {
+        "occupation": "IT 개발자 (확인 중)",
+        "age": 93
       }
     ]
   },
