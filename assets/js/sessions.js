@@ -175,10 +175,6 @@ const SESSION_DATA = [
         "age": 89
       },
       {
-        "occupation": "★ 공무원 (확인 중)",
-        "age": 93
-      },
-      {
         "occupation": "은행원 (확인 중)",
         "age": 90
       },
