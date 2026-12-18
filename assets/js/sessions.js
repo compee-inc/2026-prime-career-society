@@ -137,12 +137,30 @@ const SESSION_DATA = [
 */
 const SESSION_DATA = [
   {
+    "id": "2026-12-26",
+    "date": "12.26",
+    "day": "SAT",
+    "time": "19:00",
+    "location": "강남 인근 · 카페 전체 대관",
+    "status": "RECRUITING",
+    "targetMen": 10,
+    "targetWomen": 10,
+    "note": "토요일 저녁 7시 · 강남 · 6:6 모이면 진행",
+    "badge": "남 89년생 이하 · 여 92년생 이하<br>참가비 50,000원",
+    "men": [],
+    "women": []
+  }
+];
+
+/* 지난 회차 기록 (화면에는 표시하지 않음)
+[
+  {
     "id": "2026-12-17",
     "date": "12.17",
     "day": "THU",
     "time": "19:30",
     "location": "영등포구 양평동 인근 · 카페 전체 대관",
-    "status": "RECRUITING",
+    "status": "CLOSED",
     "targetMen": 6,
     "targetWomen": 6,
     "seatMen": "잔여 1석",
@@ -226,24 +244,6 @@ const SESSION_DATA = [
       }
     ]
   },
-  {
-    "id": "2026-12-26",
-    "date": "12.26",
-    "day": "SAT",
-    "time": "19:00",
-    "location": "강남 인근 · 카페 전체 대관",
-    "status": "RECRUITING",
-    "targetMen": 10,
-    "targetWomen": 10,
-    "note": "토요일 저녁 7시 · 강남 · 6:6 모이면 진행",
-    "badge": "남 89년생 이하 · 여 92년생 이하<br>참가비 50,000원",
-    "men": [],
-    "women": []
-  }
-];
-
-/* 지난 회차 기록 (화면에는 표시하지 않음)
-[
   {
     "id": "2026-12-11",
     "date": "12.11",
