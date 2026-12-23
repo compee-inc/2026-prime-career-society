@@ -157,7 +157,7 @@ const SESSION_DATA = [
         "age": 90
       },
       {
-        "occupation": "은행원",
+        "occupation": "금융업",
         "age": 90
       },
       {
