@@ -143,12 +143,42 @@ const SESSION_DATA = [
     "time": "19:00",
     "location": "강남 인근 · 카페 전체 대관",
     "status": "RECRUITING",
-    "targetMen": 10,
-    "targetWomen": 10,
-    "note": "토요일 저녁 7시 · 강남 · 6:6 모이면 진행",
+    "targetMen": 6,
+    "targetWomen": 6,
+    "note": "토요일 저녁 7시 · 강남 · 6:6 모이면 진행 · 신청자 기준이라 조금 바뀔 수 있어요",
     "badge": "남 89년생 이하 · 여 92년생 이하<br>참가비 50,000원",
-    "men": [],
-    "women": []
+    "men": [
+      {
+        "occupation": "전문직",
+        "age": 90
+      },
+      {
+        "occupation": "금융권",
+        "age": 90
+      },
+      {
+        "occupation": "금융권",
+        "age": 90
+      }
+    ],
+    "women": [
+      {
+        "occupation": "대기업",
+        "age": 92
+      },
+      {
+        "occupation": "대기업",
+        "age": 95
+      },
+      {
+        "occupation": "병원의료직",
+        "age": 94
+      },
+      {
+        "occupation": "중견기업 (확인 중)",
+        "age": 96
+      }
+    ]
   }
 ];
 
