@@ -153,12 +153,16 @@ const SESSION_DATA = [
         "age": 90
       },
       {
-        "occupation": "금융권",
+        "occupation": "은행원",
         "age": 90
       },
       {
-        "occupation": "금융권",
+        "occupation": "은행원",
         "age": 90
+      },
+      {
+        "occupation": "대기업 (확인 중)",
+        "age": 92
       }
     ],
     "women": [
