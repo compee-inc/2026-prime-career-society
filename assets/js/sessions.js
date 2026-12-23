@@ -149,6 +149,10 @@ const SESSION_DATA = [
     "badge": "남 89년생 이하 · 여 92년생 이하<br>참가비 50,000원",
     "men": [
       {
+        "occupation": "한의사",
+        "age": 91
+      },
+      {
         "occupation": "전문직",
         "age": 90
       },
