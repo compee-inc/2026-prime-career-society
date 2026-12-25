@@ -167,10 +167,6 @@ const SESSION_DATA = [
       {
         "occupation": "외국계 기업",
         "age": 93
-      },
-      {
-        "occupation": "대기업 (확인 중)",
-        "age": 92
       }
     ],
     "women": [
