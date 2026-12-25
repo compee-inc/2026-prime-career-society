@@ -153,10 +153,6 @@ const SESSION_DATA = [
         "age": 91
       },
       {
-        "occupation": "전문직",
-        "age": 90
-      },
-      {
         "occupation": "은행원",
         "age": 90
       },
@@ -185,10 +181,6 @@ const SESSION_DATA = [
       {
         "occupation": "경영지원",
         "age": 92
-      },
-      {
-        "occupation": "간호사 (확인 중)",
-        "age": 96
       }
     ]
   }
