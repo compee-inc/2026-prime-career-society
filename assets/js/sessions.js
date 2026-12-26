@@ -171,8 +171,8 @@ const SESSION_DATA = [
         "age": 93
       },
       {
-        "occupation": "금융권 (확인 중)",
-        "age": 94
+        "occupation": "바이오",
+        "age": 93
       }
     ],
     "women": [
