@@ -171,7 +171,7 @@ const SESSION_DATA = [
         "age": 93
       },
       {
-        "occupation": "★ 바이오",
+        "occupation": "★ 바이오회사",
         "age": 93
       },
       {
