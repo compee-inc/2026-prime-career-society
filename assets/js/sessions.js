@@ -142,12 +142,10 @@ const SESSION_DATA = [
     "day": "SAT",
     "time": "19:00",
     "location": "강남 인근 · 카페 전체 대관",
-    "status": "RECRUITING",
-    "targetMen": 6,
-    "targetWomen": 6,
-    "seatMen": "잔여 1석",
-    "seatWomen": "잔여 1석",
-    "note": "토요일 저녁 7시 · 강남 · 7:7 진행 · 신청자 기준이라 조금 바뀔 수 있어요",
+    "status": "CLOSED",
+    "targetMen": 7,
+    "targetWomen": 7,
+    "note": "9기 · 7:7 마감 · 2027년 회차는 준비 중이에요",
     "badge": "남 89년생 이하 · 여 92년생 이하<br>참가비 50,000원<br><span style=\"color:#B08A3E\">★ 자산 인증 완료 회원</span>",
     "men": [
       {
@@ -209,6 +207,20 @@ const SESSION_DATA = [
         "age": 92
       }
     ]
+  },
+  {
+    "id": "2027",
+    "date": "2027",
+    "day": "",
+    "time": "",
+    "location": "일정 미정",
+    "status": "SOON",
+    "brand": "2027 PRIVATE DATING",
+    "targetMen": 7,
+    "targetWomen": 7,
+    "note": "2027년 회차 준비 중",
+    "men": [],
+    "women": []
   }
 ];
 
@@ -770,7 +782,7 @@ const STATUS_LABEL = {
   ALMOST_FULL: 'ALMOST FULL',
   FULL:        'FULL',
   CLOSED:      'CLOSED',
-  SOON:        'OPENING SOON',
+  SOON:        '준비 중',
 };
 
 const TRANSITION_MS = 220;
@@ -817,7 +829,7 @@ function _buildCard(s) {
   const isSoon = s.status === 'SOON';
 
   const columnsHTML = isSoon
-    ? `<div class="sc-empty-state"><p>다음 회차는 11월 중 운영 예정이에요.</p><p>대기 신청을 해두시면 회차 오픈 즉시 문자로 가장 먼저 안내드려요.</p></div>`
+    ? `<div class="sc-empty-state"><p>2027년 회차는 준비 중이에요.</p><p>일정이 정해지면 이 페이지에서 안내드릴게요.</p></div>`
     : `<div class="sc-columns">
         ${_colHTML('MEN',   s.men,   s.targetMen,   s.status, s.seatMen)}
         <div class="sc-col-sep" aria-hidden="true"></div>
@@ -833,7 +845,7 @@ function _buildCard(s) {
 
   <div class="sc-body">
     <header class="sc-header">
-      <p class="sc-brand-name">2026 PRIVATE DATING</p>
+      <p class="sc-brand-name">${s.brand || '2026 PRIVATE DATING'}</p>
       <div class="sc-gold-line" aria-hidden="true"></div>
       <p class="sc-datetime">${s.time ? `${s.date} (${s.day}) &nbsp;&middot;&nbsp; ${s.time}` : s.date}</p>
       <p class="sc-location">${s.location}</p>
