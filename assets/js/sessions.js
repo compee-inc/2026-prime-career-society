@@ -142,9 +142,11 @@ const SESSION_DATA = [
     "day": "SAT",
     "time": "19:00",
     "location": "강남 인근 · 카페 전체 대관",
-    "status": "FULL",
+    "status": "RECRUITING",
     "targetMen": 6,
     "targetWomen": 6,
+    "seatMen": "잔여 1석",
+    "seatWomen": "잔여 1석",
     "note": "토요일 저녁 7시 · 강남 · 6:6 모이면 진행 · 신청자 기준이라 조금 바뀔 수 있어요",
     "badge": "남 89년생 이하 · 여 92년생 이하<br>참가비 50,000원<br><span style=\"color:#B08A3E\">★ 자산 인증 완료 회원</span>",
     "men": [
