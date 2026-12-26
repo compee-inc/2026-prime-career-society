@@ -146,7 +146,7 @@ const SESSION_DATA = [
     "targetMen": 6,
     "targetWomen": 6,
     "seatMen": "잔여 1석",
-    "seatWomen": "잔여 1석",
+    "seatWomen": "마감",
     "note": "토요일 저녁 7시 · 강남 · 6:6 모이면 진행 · 신청자 기준이라 조금 바뀔 수 있어요",
     "badge": "남 89년생 이하 · 여 92년생 이하<br>참가비 50,000원",
     "men": [
@@ -195,6 +195,10 @@ const SESSION_DATA = [
       {
         "occupation": "금융권",
         "age": 95
+      },
+      {
+        "occupation": "증권사",
+        "age": 94
       },
       {
         "occupation": "대기업 (확인 중)",
