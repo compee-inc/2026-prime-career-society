@@ -205,7 +205,7 @@ const SESSION_DATA = [
         "age": 96
       },
       {
-        "occupation": "대기업",
+        "occupation": "간호사",
         "age": 92
       }
     ]
